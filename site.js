@@ -308,6 +308,10 @@ function renderHome() {
         <a class="text-link" href="norden.html">Explore the Norden catalogue →</a>
       </div>
       <div class="norden-feature-categories" aria-label="Norden product categories">
+        <figure class="norden-feature-image">
+          <img src="assets/norden/Norden-Communication-cctv-camera.jpg" alt="Norden surveillance cameras designed to protect connected spaces" width="1920" height="1080" loading="lazy" decoding="async">
+          <figcaption><span>SECURITY SYSTEMS</span><strong>See more. Secure more.</strong></figcaption>
+        </figure>
         <a href="norden.html#catalogue"><span>01</span><strong>Surveillance systems</strong><b>↗</b></a>
         <a href="norden.html#catalogue"><span>02</span><strong>Cabling solutions</strong><b>↗</b></a>
         <a href="norden.html#catalogue"><span>03</span><strong>Pro AV &amp; communications</strong><b>↗</b></a>

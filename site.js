@@ -303,10 +303,22 @@ function renderHome() {
     <section class="section norden-home-feature"><div class="container norden-feature-grid">
       <div class="norden-feature-copy">
         <span class="eyebrow section-kicker">Featured distribution portfolio · Oman</span>
-        <h2>Norden products.<br>Through TechFusionGulf.</h2>
-        <p class="body-copy">Explore Norden's portfolio of surveillance, connectivity, professional AV, power and building technology products available through TechFusionGulf in Oman.</p>
-        <a class="text-link" href="norden.html">Explore the Norden catalogue →</a>
+        <h2>Think PLANET Technology.<br>Think TechFusionGulf.</h2>
+        <p class="body-copy">Explore PLANET's portfolio of enterprise networking, industrial Ethernet, Power over Ethernet and intelligent automation products available through TechFusionGulf in Oman.</p>
+        <a class="text-link" href="contact.html">Enquire about PLANET products →</a>
       </div>
+      <div class="norden-feature-categories" aria-label="PLANET product categories">
+        <figure class="norden-feature-image">
+          <img src="assets/cover/industrial-automation.jpg" alt="Industrial automation environment" loading="lazy" decoding="async">
+          <figcaption><span>INTELLIGENT NETWORKING</span><strong>Connect. Power. Automate.</strong></figcaption>
+        </figure>
+        <a href="https://www.planet.com.tw/en/products/lan-switches" target="_blank" rel="noopener noreferrer"><span>01</span><strong>Enterprise networking</strong><b>↗</b></a>
+        <a href="https://www.planet.com.tw/en/products/industrial-ethernet" target="_blank" rel="noopener noreferrer"><span>02</span><strong>Industrial Ethernet</strong><b>↗</b></a>
+        <a href="https://www.planet.com.tw/en/products/power-over-ethernet" target="_blank" rel="noopener noreferrer"><span>03</span><strong>Power over Ethernet</strong><b>↗</b></a>
+        <a href="https://www.planet.com.tw/en/products/industrial-automation" target="_blank" rel="noopener noreferrer"><span>04</span><strong>Industrial automation &amp; IoT</strong><b>↗</b></a>
+      </div>
+    </div></section>
+    <section class="section norden-home-feature"><div class="container norden-feature-grid">
       <div class="norden-feature-categories" aria-label="Norden product categories">
         <figure class="norden-feature-image">
           <img src="assets/norden/Norden-Communication-cctv-camera.jpg" alt="Norden surveillance cameras designed to protect connected spaces" width="1920" height="1080" loading="lazy" decoding="async">
@@ -316,6 +328,12 @@ function renderHome() {
         <a href="norden.html#catalogue"><span>02</span><strong>Cabling solutions</strong><b>↗</b></a>
         <a href="norden.html#catalogue"><span>03</span><strong>Pro AV &amp; communications</strong><b>↗</b></a>
         <a href="norden.html#catalogue"><span>04</span><strong>Power &amp; infrastructure</strong><b>↗</b></a>
+      </div>
+      <div class="norden-feature-copy">
+        <span class="eyebrow section-kicker">Featured distribution portfolio · Oman</span>
+        <h2>Norden products.<br>Through TechFusionGulf.</h2>
+        <p class="body-copy">Explore Norden's portfolio of surveillance, connectivity, professional AV, power and building technology products available through TechFusionGulf in Oman.</p>
+        <a class="text-link" href="norden.html">Explore the Norden catalogue →</a>
       </div>
     </div></section>
     <section class="section section-compact"><div class="container">

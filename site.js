@@ -119,11 +119,370 @@ const nordenProductFamilies = [
   ["lenexa","Video Analytics","AI-enabled video analytics capabilities."]
 ].map(([category,title,description]) => ({category,title,description}));
 
+
+const planetCategories = [
+  {
+    "id": "lan",
+    "title": "LAN Switches",
+    "description": "Enterprise access, aggregation and core networking."
+  },
+  {
+    "id": "industrial",
+    "title": "Industrial Ethernet",
+    "description": "Rugged networking for demanding operating environments."
+  },
+  {
+    "id": "poe",
+    "title": "Power over Ethernet",
+    "description": "Power and data distribution over network cabling."
+  },
+  {
+    "id": "automation",
+    "title": "Industrial Automation",
+    "description": "Industrial communications, sensing and energy monitoring."
+  },
+  {
+    "id": "management",
+    "title": "Network Management",
+    "description": "Centralized visibility and network administration."
+  },
+  {
+    "id": "security",
+    "title": "Network Security",
+    "description": "Secure connectivity for enterprise and industrial networks."
+  },
+  {
+    "id": "media",
+    "title": "Media Conversion",
+    "description": "Copper-to-fibre and optical network connectivity."
+  },
+  {
+    "id": "broadband",
+    "title": "Broadband Communication",
+    "description": "Access networks and last-mile connectivity."
+  },
+  {
+    "id": "wireless",
+    "title": "Wireless LAN",
+    "description": "Wireless access for enterprise and industrial environments."
+  },
+  {
+    "id": "surveillance",
+    "title": "IP Surveillance",
+    "description": "Network video and intelligent surveillance."
+  },
+  {
+    "id": "telephony",
+    "title": "IP Telephony",
+    "description": "IP-based voice communications."
+  },
+  {
+    "id": "peripheral",
+    "title": "Network Peripheral",
+    "description": "Accessories for network deployment."
+  },
+  {
+    "id": "home",
+    "title": "Home Automation",
+    "description": "Connected devices for smart environments."
+  }
+];
+const planetProductFamilies = [
+  {
+    "category": "lan",
+    "title": "Layer 3 Managed Switches",
+    "description": "Routing and switching for enterprise core and aggregation networks."
+  },
+  {
+    "category": "lan",
+    "title": "Layer 2+ Managed Switches",
+    "description": "Managed connectivity for access and distribution networks."
+  },
+  {
+    "category": "lan",
+    "title": "Web Smart Switches",
+    "description": "Web-configurable switches for smaller networks."
+  },
+  {
+    "category": "lan",
+    "title": "Unmanaged Switches",
+    "description": "Plug-and-play Ethernet connectivity."
+  },
+  {
+    "category": "lan",
+    "title": "Data Centre Switches",
+    "description": "High-bandwidth switching for data centre infrastructure."
+  },
+  {
+    "category": "lan",
+    "title": "Metro Ethernet Switches",
+    "description": "Fibre aggregation for metropolitan networks."
+  },
+  {
+    "category": "industrial",
+    "title": "Rack-mount Industrial Switches",
+    "description": "Industrial switching for cabinet and rack deployments."
+  },
+  {
+    "category": "industrial",
+    "title": "DIN-rail Managed Switches",
+    "description": "Industrial managed connectivity for control cabinets."
+  },
+  {
+    "category": "industrial",
+    "title": "DIN-rail Unmanaged Switches",
+    "description": "Simple industrial Ethernet connectivity."
+  },
+  {
+    "category": "industrial",
+    "title": "Flat-type Industrial Switches",
+    "description": "Compact wall-mount networking equipment."
+  },
+  {
+    "category": "industrial",
+    "title": "EN50155 Railway Switches",
+    "description": "Switches for rail and transport applications."
+  },
+  {
+    "category": "industrial",
+    "title": "Industrial Media Converters",
+    "description": "Fibre and copper connectivity in industrial environments."
+  },
+  {
+    "category": "industrial",
+    "title": "Industrial Cellular Gateways",
+    "description": "Cellular connectivity for remote industrial networks."
+  },
+  {
+    "category": "poe",
+    "title": "PoE+ Managed Switches",
+    "description": "Managed Ethernet switching with IEEE 802.3at power delivery."
+  },
+  {
+    "category": "poe",
+    "title": "PoE++ Managed Switches",
+    "description": "High-power Ethernet switching for compatible devices."
+  },
+  {
+    "category": "poe",
+    "title": "PoE Injectors and Hubs",
+    "description": "Add power delivery to existing Ethernet links."
+  },
+  {
+    "category": "poe",
+    "title": "PoE Splitters",
+    "description": "Separate Ethernet data and DC power for compatible equipment."
+  },
+  {
+    "category": "poe",
+    "title": "PoE Extenders",
+    "description": "Extend PoE connectivity beyond typical deployment distances."
+  },
+  {
+    "category": "poe",
+    "title": "Long Reach PoE",
+    "description": "Network and power connectivity over extended cable runs."
+  },
+  {
+    "category": "poe",
+    "title": "Industrial PoE Equipment",
+    "description": "Rugged power and data distribution."
+  },
+  {
+    "category": "automation",
+    "title": "LoRaWAN Gateways",
+    "description": "Long-range wireless connectivity for IoT devices."
+  },
+  {
+    "category": "automation",
+    "title": "LoRaWAN Sensors and Controllers",
+    "description": "Remote sensing and control in compatible IoT networks."
+  },
+  {
+    "category": "automation",
+    "title": "Modbus Gateways",
+    "description": "Bridge industrial devices and Modbus networks."
+  },
+  {
+    "category": "automation",
+    "title": "Serial Device Servers",
+    "description": "Connect serial equipment to Ethernet networks."
+  },
+  {
+    "category": "automation",
+    "title": "EtherCAT Devices",
+    "description": "Industrial networking for compatible automation systems."
+  },
+  {
+    "category": "automation",
+    "title": "Smart Power Meters",
+    "description": "Monitor electrical energy use and operating parameters."
+  },
+  {
+    "category": "automation",
+    "title": "Industrial I/O Modules",
+    "description": "Connect field signals and automation systems."
+  },
+  {
+    "category": "management",
+    "title": "Universal Network Management Systems",
+    "description": "Centralized monitoring and management of compatible devices."
+  },
+  {
+    "category": "management",
+    "title": "Network Management Controllers",
+    "description": "Dedicated controllers for network operations."
+  },
+  {
+    "category": "management",
+    "title": "Cloud Network Management",
+    "description": "Remote monitoring through supported cloud platforms."
+  },
+  {
+    "category": "management",
+    "title": "Renewable Energy Management",
+    "description": "Monitoring and management of compatible renewable-energy network equipment."
+  },
+  {
+    "category": "security",
+    "title": "VPN Security Routers",
+    "description": "Secure connectivity between sites and remote networks."
+  },
+  {
+    "category": "security",
+    "title": "Cybersecurity Gateways",
+    "description": "Network traffic security and threat protection."
+  },
+  {
+    "category": "security",
+    "title": "Zero Trust Security Gateways",
+    "description": "Access control for supported zero-trust deployments."
+  },
+  {
+    "category": "security",
+    "title": "Industrial Security Routers",
+    "description": "Secure routing for industrial networks."
+  },
+  {
+    "category": "media",
+    "title": "Gigabit Media Converters",
+    "description": "Convert between compatible copper and fibre interfaces."
+  },
+  {
+    "category": "media",
+    "title": "10G Media Converters",
+    "description": "High-speed media conversion for fibre networks."
+  },
+  {
+    "category": "media",
+    "title": "SFP and SFP+ Transceivers",
+    "description": "Optical modules for compatible network interfaces."
+  },
+  {
+    "category": "media",
+    "title": "Media Converter Chassis",
+    "description": "Centralized mounting for compatible conversion modules."
+  },
+  {
+    "category": "broadband",
+    "title": "GPON and XGS-PON OLTs",
+    "description": "Optical line terminals for passive optical networks."
+  },
+  {
+    "category": "broadband",
+    "title": "Optical Network Units",
+    "description": "Subscriber-side optical network connectivity."
+  },
+  {
+    "category": "broadband",
+    "title": "Ethernet over VDSL",
+    "description": "Broadband connectivity over compatible copper infrastructure."
+  },
+  {
+    "category": "wireless",
+    "title": "Indoor Wireless Access Points",
+    "description": "Wi-Fi connectivity for commercial and enterprise spaces."
+  },
+  {
+    "category": "wireless",
+    "title": "Outdoor Wireless Access Points",
+    "description": "Wireless connectivity for outdoor deployments."
+  },
+  {
+    "category": "wireless",
+    "title": "Industrial Wireless Access Points",
+    "description": "Rugged wireless connectivity for industrial environments."
+  },
+  {
+    "category": "wireless",
+    "title": "Wireless Controllers",
+    "description": "Centralized management of compatible wireless access points."
+  },
+  {
+    "category": "surveillance",
+    "title": "IP Cameras",
+    "description": "Network-based video capture."
+  },
+  {
+    "category": "surveillance",
+    "title": "Network Video Recorders",
+    "description": "Recording and management of compatible IP cameras."
+  },
+  {
+    "category": "surveillance",
+    "title": "AI Surveillance Stations",
+    "description": "Intelligent video analytics for compatible surveillance systems."
+  },
+  {
+    "category": "telephony",
+    "title": "IP Phones",
+    "description": "Network-based voice communication endpoints."
+  },
+  {
+    "category": "telephony",
+    "title": "IP PBX Systems",
+    "description": "IP telephony call management."
+  },
+  {
+    "category": "telephony",
+    "title": "VoIP Gateways",
+    "description": "Connect compatible telephone and IP voice networks."
+  },
+  {
+    "category": "peripheral",
+    "title": "Network Adapters",
+    "description": "Connectivity accessories for compatible systems."
+  },
+  {
+    "category": "peripheral",
+    "title": "Power Supplies and Accessories",
+    "description": "Supporting equipment for network installations."
+  },
+  {
+    "category": "home",
+    "title": "Smart Home Gateways",
+    "description": "Centralized connectivity for compatible smart home devices."
+  },
+  {
+    "category": "home",
+    "title": "Smart Sensors",
+    "description": "Monitoring for compatible home automation systems."
+  }
+];
+
 function nordenEnquiryHref(productName = "") {
   const subject = productName ? `Norden product enquiry: ${productName}` : "Norden product enquiry";
   const body = productName
     ? `Hello TechFusionGulf,\n\nI would like to enquire about: ${productName}.\n\nPlease share the relevant product information, datasheet and quotation details.\n\nOrganisation: \nName: \nContact number: `
     : "Hello TechFusionGulf,\n\nI would like to enquire about Norden products.\n\nProduct / category: \nOrganisation: \nName: \nContact number: ";
+  return `mailto:sales@techfusiongulf.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+function planetEnquiryHref(productName = "") {
+  const subject = productName ? `PLANET product enquiry: ${productName}` : "PLANET product enquiry";
+  const body = productName
+    ? `Hello TechFusionGulf,\n\nI would like to enquire about: ${productName}.\n\nPlease share the relevant product information, datasheet and quotation details.\n\nOrganisation: \nName: \nContact number: `
+    : "Hello TechFusionGulf,\n\nI would like to enquire about PLANET products.\n\nProduct / category: \nOrganisation: \nName: \nContact number: ";
   return `mailto:sales@techfusiongulf.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
@@ -205,6 +564,7 @@ function renderHeader() {
             </div>
           </details>
           ${navLink("industries.html", "Industries", active === "industries")}
+          ${navLink("planet.html", "PLANET", active === "planet")}
           ${navLink("norden.html", "Norden", active === "norden")}
           ${navLink("experience.html", "Experience", active === "experience")}
           ${navLink("about.html", "About", active === "about")}
@@ -254,6 +614,7 @@ function renderFooter() {
           <div class="footer-column"><strong>Explore</strong>
             <a href="${basePath()}solutions.html">Solutions</a>
             <a href="${basePath()}industries.html">Industries</a>
+            <a href="${basePath()}planet.html">PLANET products</a>
             <a href="${basePath()}norden.html">Norden products</a>
             <a href="${basePath()}experience.html">Experience</a>
           </div>
@@ -305,17 +666,17 @@ function renderHome() {
         <span class="eyebrow section-kicker">Featured distribution portfolio · Oman</span>
         <h2>Think PLANET Technology.<br>Think TechFusionGulf.</h2>
         <p class="body-copy">Explore PLANET's portfolio of enterprise networking, industrial Ethernet, Power over Ethernet and intelligent automation products available through TechFusionGulf in Oman.</p>
-        <a class="text-link" href="contact.html">Enquire about PLANET products →</a>
+        <a class="text-link" href="planet.html">Explore the PLANET catalogue →</a>
       </div>
       <div class="norden-feature-categories" aria-label="PLANET product categories">
         <figure class="norden-feature-image">
-          <img src="assets/cover/industrial-automation.jpg" alt="Industrial automation environment" loading="lazy" decoding="async">
+          <img src="https://www.planet.com.tw/storage/products/49875/edm2_GS-6322-48UP4X1.png" alt="PLANET managed Ethernet networking equipment" onerror="this.onerror=null;this.src='assets/cover/industrial-automation.jpg'" loading="lazy" decoding="async">
           <figcaption><span>INTELLIGENT NETWORKING</span><strong>Connect. Power. Automate.</strong></figcaption>
         </figure>
-        <a href="https://www.planet.com.tw/en/products/lan-switches" target="_blank" rel="noopener noreferrer"><span>01</span><strong>Enterprise networking</strong><b>↗</b></a>
-        <a href="https://www.planet.com.tw/en/products/industrial-ethernet" target="_blank" rel="noopener noreferrer"><span>02</span><strong>Industrial Ethernet</strong><b>↗</b></a>
-        <a href="https://www.planet.com.tw/en/products/power-over-ethernet" target="_blank" rel="noopener noreferrer"><span>03</span><strong>Power over Ethernet</strong><b>↗</b></a>
-        <a href="https://www.planet.com.tw/en/products/industrial-automation" target="_blank" rel="noopener noreferrer"><span>04</span><strong>Industrial automation &amp; IoT</strong><b>↗</b></a>
+        <a href="planet.html?category=lan#catalogue"><span>01</span><strong>Enterprise networking</strong><b>↗</b></a>
+        <a href="planet.html?category=industrial#catalogue"><span>02</span><strong>Industrial Ethernet</strong><b>↗</b></a>
+        <a href="planet.html?category=poe#catalogue"><span>03</span><strong>Power over Ethernet</strong><b>↗</b></a>
+        <a href="planet.html?category=automation#catalogue"><span>04</span><strong>Industrial automation &amp; IoT</strong><b>↗</b></a>
       </div>
     </div></section>
     <section class="section norden-home-feature"><div class="container norden-feature-grid">
@@ -561,6 +922,91 @@ function renderNorden() {
     ${ctaBand("Norden product enquiries", "Looking for a particular product or specification?", nordenEnquiryHref(), "Enquire with TFG")}`;
 }
 
+function renderPlanet() {
+  const portfolioHighlights = [
+  {
+    "title": "Enterprise networking",
+    "image": "https://www.planet.com.tw/storage/products/49875/box_GS-6322-48UP4X.jpg",
+    "alt": "PLANET GS-6322-48UP4X managed Ethernet switch"
+  },
+  {
+    "title": "Industrial Ethernet",
+    "image": "https://www.planet.com.tw/storage/products/49904/box_WGS-5215-16UP4XV1.jpg",
+    "alt": "PLANET WGS-5215-16UP4XV industrial Ethernet switch"
+  },
+  {
+    "title": "Power over Ethernet",
+    "image": "https://www.planet.com.tw/storage/products/49907/box_UPOE-1600XG.jpg",
+    "alt": "PLANET UPOE-1600XG managed PoE injector hub"
+  },
+  {
+    "title": "AI surveillance",
+    "image": "https://www.planet.com.tw/storage/products/49934/box_AIS-10001.jpg",
+    "alt": "PLANET AIS-1000 AI surveillance station"
+  }
+];
+  const categoryCards = planetCategories.map((category, index) => `
+    <a class="norden-category-card" href="#catalogue" data-category-link="${category.id}">
+      <span class="card-index">${String(index + 1).padStart(2, "0")}</span>
+      <h3>${category.title}</h3>
+      <p>${category.description}</p>
+      <span class="card-arrow">Explore products →</span>
+    </a>`).join("");
+  const productCards = planetProductFamilies.map(product => {
+    const category = planetCategories.find(item => item.id === product.category);
+    return `
+      <article class="norden-product-card" data-category="${product.category}" data-search="${(product.title + " " + product.description + " " + category.title).toLowerCase()}">
+        <span class="norden-product-category">${category.title}</span>
+        <h3>${product.title}</h3>
+        <p>${product.description}</p>
+        <a class="text-link" href="${planetEnquiryHref(product.title)}">Enquire about this product →</a>
+      </article>`;
+  }).join("");
+  return `${hero("PLANET · Networking &amp; communication", "Think PLANET Technology. Think TechFusionGulf.", "Explore PLANET Technology's portfolio of enterprise networking, industrial Ethernet, Power over Ethernet, network security and industrial automation.", `<strong>Product enquiries</strong>Contact TechFusionGulf for product information, model-specific specifications, datasheets and quotation requests in Oman.`)}
+    <section class="section section-compact"><div class="container">
+      <div class="norden-intro-panel">
+        <span class="eyebrow section-kicker">PLANET at TechFusionGulf</span>
+        <h2>Intelligent connectivity for enterprise and industrial environments.</h2>
+        <p class="body-copy">Explore PLANET Technology's networking and communication portfolio through TechFusionGulf in Oman. Browse the product families below and contact our team for model selection, current documentation, availability and quotations.</p>
+        <a class="button" href="${planetEnquiryHref()}">Enquire about PLANET <span aria-hidden="true">↗</span></a>
+      </div>
+    </div></section>
+    <section class="section section-compact"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow section-kicker">PLANET portfolio</span><h2>A closer look at selected product ranges.</h2></div><p>Explore selected product ranges and send your enquiry directly to TechFusionGulf.</p></div>
+      <div class="norden-portfolio-grid">${portfolioHighlights.map(item => `
+        <figure class="norden-portfolio-card">
+          <div class="norden-portfolio-image">
+            <img src="${item.image}" onerror="this.style.display='none';this.parentElement.classList.add('planet-image-unavailable')" alt="${item.alt}" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>${item.title}</span><span class="norden-portfolio-label">Enquire through TechFusionGulf</span></figcaption>
+        </figure>`).join("")}</div>
+      <p class="company-note">Product imagery: PLANET Technology Corporation. <a href="https://www.planet.com.tw/en" target="_blank" rel="noopener noreferrer">Manufacturer website ↗</a>.</p>
+    </div></section>
+    <section class="section"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow section-kicker">Product portfolio</span><h2>Explore by category.</h2></div><p>Browse the main product areas within PLANET's portfolio. Select a category to view its product families.</p></div>
+      <div class="norden-category-grid">${categoryCards}</div>
+    </div></section>
+    <section class="section section-compact" id="catalogue"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow section-kicker">PLANET catalogue</span><h2>Browse product families.</h2></div><p>Use the search and category filter to find a product family, then send an enquiry directly to TechFusionGulf.</p></div>
+      <div class="norden-catalogue-controls">
+        <label class="norden-search-label" for="norden-search">Search catalogue
+          <input id="norden-search" type="search" placeholder="Search products or categories" autocomplete="off">
+        </label>
+        <label class="norden-filter-label" for="norden-category-filter">Category
+          <select id="norden-category-filter">
+            <option value="all">All categories</option>
+            ${planetCategories.map(category => `<option value="${category.id}">${category.title}</option>`).join("")}
+          </select>
+        </label>
+      </div>
+      <p class="norden-results-count" id="norden-results-count" aria-live="polite">${planetProductFamilies.length} product families</p>
+      <div class="norden-product-grid" id="norden-product-grid">${productCards}</div>
+      <p class="norden-empty-state" id="norden-empty-state" hidden>No product families match that search. Try another term or category.</p>
+      <p class="company-note">This catalogue presents product families, not a live stock list. Exact models, technical specifications, datasheets, compatibility and availability are confirmed against current PLANET documentation for each enquiry.</p>
+    </div></section>
+    ${ctaBand("PLANET product enquiries", "Looking for a particular product or specification?", planetEnquiryHref(), "Enquire with TFG")}`;
+}
+
 function initNordenCatalogue() {
   const search = document.querySelector("#norden-search");
   const filter = document.querySelector("#norden-category-filter");
@@ -582,6 +1028,14 @@ function initNordenCatalogue() {
     count.textContent = `${visible} product famil${visible === 1 ? "y" : "ies"}`;
     empty.hidden = visible !== 0;
   };
+  if (document.body.dataset.page === "planet") {
+    const initialCategory = new URLSearchParams(window.location.search).get("category");
+    if (initialCategory && [...filter.options].some(option => option.value === initialCategory)) {
+      filter.value = initialCategory;
+      update();
+    }
+    if (window.location.hash === "#catalogue") document.getElementById("catalogue")?.scrollIntoView();
+  }
   search.addEventListener("input", update);
   filter.addEventListener("change", update);
   document.querySelectorAll("[data-category-link]").forEach(link => {
@@ -613,6 +1067,7 @@ const pages = {
   industries: renderIndustries,
   experience: renderExperience,
   about: renderAbout,
+  planet: renderPlanet,
   norden: renderNorden,
   contact: renderContact
 };
@@ -623,5 +1078,5 @@ const page = pages[document.body.dataset.page];
 if (page) {
   const content = page();
   if (content) document.querySelector("#main-content").innerHTML = content;
-  if (document.body.dataset.page === "norden") initNordenCatalogue();
+  if (["norden", "planet"].includes(document.body.dataset.page)) initNordenCatalogue();
 }

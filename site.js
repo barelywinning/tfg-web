@@ -670,7 +670,7 @@ function renderHome() {
       </div>
       <div class="norden-feature-categories" aria-label="PLANET product categories">
         <figure class="norden-feature-image">
-          <img src="https://www.planet.com.tw/storage/solutions/industrial-ethernet/IE_total_solution_202007.webp" alt="PLANET rugged industrial Ethernet networking product range" onerror="this.onerror=null;this.src='assets/cover/industrial-automation.jpg'" loading="lazy" decoding="async">
+          <img src="https://jabil.com/dam/jcr%3A58e9663e-5fa1-4234-a3d2-0a1f3d26be7f/switching-and-routing-hero.jpg" alt="Enterprise network switching and routing infrastructure" onerror="this.onerror=null;this.src='assets/cover/industrial-automation.jpg'" loading="lazy" decoding="async">
           <figcaption><span>INTELLIGENT NETWORKING</span><strong>Connect. Power. Automate.</strong></figcaption>
         </figure>
         <a href="planet.html?category=lan#catalogue"><span>01</span><strong>Enterprise networking</strong><b>↗</b></a>

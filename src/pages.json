@@ -1,0 +1,138 @@
+[
+  {
+    "path": "index.html",
+    "dataset": {
+      "page": "home"
+    },
+    "title": "TechFusionGulf | ICT & Industrial Technology Solutions Oman",
+    "description": "Enterprise networking, industrial automation and engineering solutions in Oman, including PLANET Technology and Norden products."
+  },
+  {
+    "path": "about.html",
+    "dataset": {
+      "page": "about"
+    },
+    "title": "About TechFusionGulf | Muscat, Oman",
+    "description": "Learn about TechFusionGulf's multidisciplinary technology and engineering capabilities in Oman."
+  },
+  {
+    "path": "contact.html",
+    "dataset": {
+      "page": "contact"
+    },
+    "title": "Contact TechFusionGulf | Request a Quote in Oman",
+    "description": "Send product, quotation and engineering enquiries to TechFusionGulf in Muscat, Oman."
+  },
+  {
+    "path": "experience.html",
+    "dataset": {
+      "page": "experience"
+    },
+    "title": "Team Experience | TechFusionGulf Oman",
+    "description": "Explore our team's prior professional experience in industrial automation, enterprise technology and engineering."
+  },
+  {
+    "path": "industries.html",
+    "dataset": {
+      "page": "industries"
+    },
+    "title": "Industries | TechFusionGulf Oman",
+    "description": "Technology and engineering capabilities for industrial, commercial and enterprise environments."
+  },
+  {
+    "path": "solutions.html",
+    "dataset": {
+      "page": "solutions"
+    },
+    "title": "Technology & Engineering Solutions | TechFusionGulf Oman",
+    "description": "Explore enterprise ICT, industrial automation, engineering and building technology solutions."
+  },
+  {
+    "path": "planet.html",
+    "dataset": {
+      "page": "planet"
+    },
+    "title": "PLANET Technology Oman | Network Switches & Industrial Ethernet | TFG",
+    "description": "Explore PLANET network switches, industrial Ethernet, PoE and industrial automation products through TechFusionGulf in Oman."
+  },
+  {
+    "path": "norden.html",
+    "dataset": {
+      "page": "norden"
+    },
+    "title": "Norden Communication Oman | Cabling & Surveillance | TFG",
+    "description": "Explore Norden surveillance, structured cabling, AV, power and data centre infrastructure in Oman."
+  },
+  {
+    "path": "solutions/ict.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "ict"
+    },
+    "title": "ICT & Enterprise Infrastructure Oman | TechFusionGulf",
+    "description": "Networks, communications and the physical foundations of enterprise IT. Explore solutions through TechFusionGulf in Oman."
+  },
+  {
+    "path": "solutions/cybersecurity.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "cybersecurity"
+    },
+    "title": "Cybersecurity & Enterprise IT Oman | TechFusionGulf",
+    "description": "IT management tools spanning identities, endpoints, operations and security. Explore solutions through TechFusionGulf in Oman."
+  },
+  {
+    "path": "solutions/elv.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "elv"
+    },
+    "title": "ELV & Physical Systems Oman | TechFusionGulf",
+    "description": "Integrated low-voltage systems for communication, safety and shared spaces. Explore solutions through TechFusionGulf in Oman."
+  },
+  {
+    "path": "solutions/industrial-automation.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "industrial-automation"
+    },
+    "title": "Industrial Automation Oman | TechFusionGulf",
+    "description": "Plant and process control, upgrades and turnkey automation projects. Explore solutions through TechFusionGulf in Oman."
+  },
+  {
+    "path": "solutions/building-automation.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "building-automation"
+    },
+    "title": "Building Automation Oman | TechFusionGulf",
+    "description": "Controls for building comfort, operation, energy use and lifecycle. Explore solutions through TechFusionGulf in Oman."
+  },
+  {
+    "path": "solutions/instrumentation.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "instrumentation"
+    },
+    "title": "Field Instrumentation Oman | TechFusionGulf",
+    "description": "Instrumentation engineering and documentation for operating plant. Explore solutions through TechFusionGulf in Oman."
+  },
+  {
+    "path": "solutions/engineering.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "engineering"
+    },
+    "title": "Engineering Services Oman | TechFusionGulf",
+    "description": "System design, implementation, commissioning and on-site support. Explore solutions through TechFusionGulf in Oman."
+  },
+  {
+    "path": "solutions/software.html",
+    "dataset": {
+      "page": "solution",
+      "solution": "software"
+    },
+    "title": "Software & IT Services Oman | TechFusionGulf",
+    "description": "Custom software, digital products and specialist IT delivery. Explore solutions through TechFusionGulf in Oman."
+  }
+]

@@ -1,0 +1,876 @@
+{
+  "solutions": [
+    {
+      "id": "ict",
+      "division": "technology-infrastructure",
+      "title": "ICT & Enterprise Infrastructure",
+      "short": "Networks, communications and the physical foundations of enterprise IT.",
+      "intro": "TFG's ICT and ELV division works across enterprise and wireless networks, communications, data-centre infrastructure and structured cabling. Project-specific scope is agreed around each operating environment.",
+      "items": [
+        "Unified network infrastructure",
+        "Wireless network infrastructure",
+        "IP telephony",
+        "Voice, data and video systems",
+        "UPS systems",
+        "Data-centre infrastructure",
+        "Structured cabling systems",
+        "Fibre-optic networks"
+      ],
+      "related": "Related capabilities include CCTV and access control, IPTV, audio and video conferencing, and public-address and paging systems."
+    },
+    {
+      "id": "cybersecurity",
+      "division": "technology-infrastructure",
+      "title": "Cybersecurity & Enterprise IT",
+      "short": "IT management tools spanning identities, endpoints, operations and security.",
+      "intro": "TFG implements and supports enterprise IT management solutions, including ManageEngine. The portfolio covers infrastructure management as well as security-related capabilities.",
+      "items": [
+        "Identity and access management",
+        "Enterprise service management",
+        "Unified endpoint management and security",
+        "IT operations management",
+        "Security information and event management",
+        "Advanced IT analytics",
+        "Zero Trust security",
+        "Remote-work management"
+      ],
+      "related": "Documented deployment options include on-premises, cloud-native, cloud-ready and Managed Service Provider models."
+    },
+    {
+      "id": "elv",
+      "division": "building-digital",
+      "title": "ELV & Physical Systems",
+      "short": "Integrated low-voltage systems for communication, safety and shared spaces.",
+      "intro": "TFG works across low-voltage and ICT systems for connected, functional spaces. Project-specific scope is established with each customer.",
+      "items": [
+        "CCTV and access control",
+        "IP telephony",
+        "Voice, data and video systems",
+        "IPTV",
+        "Audio and video conferencing",
+        "Public-address and paging systems",
+        "Structured cabling",
+        "Fibre-optic networks"
+      ],
+      "related": "UPS systems and data-centre infrastructure are also part of the ICT and ELV offering."
+    },
+    {
+      "id": "industrial-automation",
+      "division": "industrial-technologies",
+      "title": "Industrial Automation",
+      "short": "Plant and process control, upgrades and turnkey automation projects.",
+      "intro": "TFG delivers industrial and process automation across DCS, PLC, SCADA, HMI, drives and MCC, including turnkey projects and upgrades or migrations of existing systems.",
+      "items": [
+        "DCS, PLC and SCADA systems",
+        "HMI and process visualisation",
+        "Drives and motor control centres",
+        "System upgrades and migration",
+        "Logic, interlocks and sequence control",
+        "Plant control loops",
+        "Turnkey automation projects",
+        "Factory and site acceptance test support"
+      ],
+      "related": "Platforms in the technology ecosystem include Honeywell, Emerson, ABB, Rockwell / Allen-Bradley and Siemens. See the technology ecosystem page for examples."
+    },
+    {
+      "id": "building-automation",
+      "division": "building-digital",
+      "title": "Building Automation",
+      "short": "Controls for building comfort, operation, energy use and lifecycle.",
+      "intro": "Building automation can support comfortable spaces, efficient operation, lower energy consumption and operating costs, and longer utility life cycles.",
+      "items": [
+        "Infrastructure controllers",
+        "Occupancy systems",
+        "Lighting systems",
+        "Constant-volume air-handling units",
+        "VAV hybrid systems",
+        "Variable-volume air-handling units",
+        "Chilled-, condenser- and hot-water systems",
+        "Alarms, room automation and central plant systems"
+      ],
+      "related": "The exact system design and scope are determined against the building and customer requirements."
+    },
+    {
+      "id": "instrumentation",
+      "division": "engineering-instrumentation",
+      "title": "Field Instrumentation",
+      "short": "Instrumentation engineering and documentation for operating plant.",
+      "intro": "TFG provides field instrumentation and engineering, including measurement of forces, movement, temperature, vibration, acoustics and emissions.",
+      "items": [
+        "P&ID reconciliation",
+        "Instrument specification and selection",
+        "Junction-box schedules and drawings",
+        "Cable schedules and routing drawings",
+        "System inspection services",
+        "I/O listings",
+        "Instrument location and hook-up drawings",
+        "Control-room layouts and procurement support"
+      ],
+      "related": "The offering also includes supply of measuring and controlling field instruments."
+    },
+    {
+      "id": "engineering",
+      "division": "engineering-instrumentation",
+      "title": "Engineering Services",
+      "short": "System design, implementation, commissioning and on-site support.",
+      "intro": "TFG's engineers program PLC and DCS systems, logic and interlocks, recipes and batch control, and SCADA. Services extend from system architecture and drawings through implementation and support.",
+      "items": [
+        "Turnkey DCS, PLC and SCADA projects",
+        "System architecture design",
+        "AutoCAD / MicroStation drafting",
+        "Logic and safety interlocks",
+        "Logs, reports, history and trends",
+        "Sequence-of-operations implementation",
+        "HMI and SCADA design and development",
+        "FAT / SAT support, installation and commissioning",
+        "Troubleshooting, maintenance and resident support",
+        "Functional specifications and control-system integration"
+      ],
+      "related": "Engagement scope may include design, system selection, procurement support, configuration, integration and commissioning."
+    },
+    {
+      "id": "software",
+      "division": "building-digital",
+      "title": "Software & IT Services",
+      "short": "Custom software, digital products and specialist IT delivery.",
+      "intro": "TFG builds software and provides IT services, spanning product and application development, design, augmentation and workflow automation.",
+      "items": [
+        "IT staff augmentation",
+        "Web development",
+        "Java development",
+        "Mobile application development",
+        "Website design",
+        "E-commerce development",
+        "Product development",
+        "Custom UI/UX development",
+        "Workflow and process automation using Python and n8n"
+      ],
+      "related": "Technical expertise includes Java, Android, iOS, React Native, Flutter, Angular, React, JavaScript, Node.js, PHP, .NET and Python."
+    }
+  ],
+  "nordenCategories": [
+    {
+      "id": "surveillance",
+      "title": "Surveillance Systems",
+      "description": "Cameras, recording and video surveillance infrastructure."
+    },
+    {
+      "id": "cabling",
+      "title": "Cabling Solutions",
+      "description": "Copper and fibre connectivity, cabinets, racks and cabling infrastructure."
+    },
+    {
+      "id": "pro-av",
+      "title": "Pro AV Solutions",
+      "description": "Professional audio, video, conferencing, displays and AVoIP."
+    },
+    {
+      "id": "power",
+      "title": "Power Solutions",
+      "description": "Power continuity and conversion products, including UPS and solar inverters."
+    },
+    {
+      "id": "access-control",
+      "title": "Access Control Systems",
+      "description": "Biometric controllers, access panels and readers."
+    },
+    {
+      "id": "fire-alarm",
+      "title": "Fire Alarm Systems",
+      "description": "Fire alarm panels, detectors, modules and associated cabling."
+    },
+    {
+      "id": "data-centres",
+      "title": "Data Centres",
+      "description": "Racks, containment, infrastructure management and cooling."
+    },
+    {
+      "id": "lenexa",
+      "title": "Lenexa",
+      "description": "AI-enabled video management and analytics solutions."
+    }
+  ],
+  "nordenProductFamilies": [
+    {
+      "category": "surveillance",
+      "title": "Thermal Cameras",
+      "description": "Thermal imaging options for specialist surveillance requirements."
+    },
+    {
+      "category": "surveillance",
+      "title": "PTZ Cameras",
+      "description": "Pan, tilt and zoom cameras for flexible area coverage."
+    },
+    {
+      "category": "surveillance",
+      "title": "Dome Cameras",
+      "description": "Dome-format cameras for indoor and outdoor surveillance."
+    },
+    {
+      "category": "surveillance",
+      "title": "Bullet Cameras",
+      "description": "Bullet-format cameras for perimeter and general surveillance."
+    },
+    {
+      "category": "surveillance",
+      "title": "Explosion-proof Cameras",
+      "description": "Specialist camera options for demanding hazardous environments."
+    },
+    {
+      "category": "surveillance",
+      "title": "Body-worn Cameras",
+      "description": "Wearable video capture for mobile personnel."
+    },
+    {
+      "category": "surveillance",
+      "title": "Vehicle Cameras",
+      "description": "Video surveillance options for vehicle applications."
+    },
+    {
+      "category": "surveillance",
+      "title": "Network Video Recorders",
+      "description": "Recording and management hardware for video surveillance systems."
+    },
+    {
+      "category": "cabling",
+      "title": "Copper Cabling",
+      "description": "Structured copper cabling products for network connectivity."
+    },
+    {
+      "category": "cabling",
+      "title": "Fibre-optic Cabling",
+      "description": "Fibre connectivity products for data and communications networks."
+    },
+    {
+      "category": "cabling",
+      "title": "Network Cabinets & Racks",
+      "description": "Enclosures and rack infrastructure for network equipment."
+    },
+    {
+      "category": "cabling",
+      "title": "Power Distribution Units",
+      "description": "Rack-level power distribution products."
+    },
+    {
+      "category": "cabling",
+      "title": "Fire-resistant Cables",
+      "description": "Cable options for fire and life-safety system installations."
+    },
+    {
+      "category": "pro-av",
+      "title": "Public Address & Voice Alarm",
+      "description": "PA and PAVA systems for communication and emergency announcements."
+    },
+    {
+      "category": "pro-av",
+      "title": "Audio Conferencing",
+      "description": "Audio solutions for meeting and collaboration spaces."
+    },
+    {
+      "category": "pro-av",
+      "title": "Professional Displays",
+      "description": "Display solutions for commercial and collaboration environments."
+    },
+    {
+      "category": "pro-av",
+      "title": "Audio-Video over IP",
+      "description": "Network-based distribution of professional audio and video."
+    },
+    {
+      "category": "power",
+      "title": "Uninterruptible Power Supplies",
+      "description": "UPS products for continuity of critical electrical loads."
+    },
+    {
+      "category": "power",
+      "title": "Solar Inverters",
+      "description": "Power conversion products for solar installations."
+    },
+    {
+      "category": "access-control",
+      "title": "Biometric Controllers",
+      "description": "Biometric access control hardware."
+    },
+    {
+      "category": "access-control",
+      "title": "Access Control Panels",
+      "description": "Control panels for electronic access management."
+    },
+    {
+      "category": "access-control",
+      "title": "Access Readers",
+      "description": "Reader devices for credential-based entry systems."
+    },
+    {
+      "category": "fire-alarm",
+      "title": "Fire Alarm Panels",
+      "description": "Control and indication panels for fire detection systems."
+    },
+    {
+      "category": "fire-alarm",
+      "title": "Fire Detectors",
+      "description": "Detection devices for fire alarm installations."
+    },
+    {
+      "category": "fire-alarm",
+      "title": "Fire Alarm Modules",
+      "description": "Modules and interface components for fire alarm systems."
+    },
+    {
+      "category": "data-centres",
+      "title": "Data Centre Cabinets",
+      "description": "Cabinet infrastructure for data centre environments."
+    },
+    {
+      "category": "data-centres",
+      "title": "Containment Systems",
+      "description": "Containment solutions for organised data centre infrastructure."
+    },
+    {
+      "category": "data-centres",
+      "title": "Data Centre Infrastructure Management",
+      "description": "DCIM tools for monitoring and managing data centre infrastructure."
+    },
+    {
+      "category": "data-centres",
+      "title": "Precision Cooling",
+      "description": "Cooling solutions for data centre environments."
+    },
+    {
+      "category": "lenexa",
+      "title": "Video Management Software",
+      "description": "Video management software for surveillance environments."
+    },
+    {
+      "category": "lenexa",
+      "title": "Video Analytics",
+      "description": "AI-enabled video analytics capabilities."
+    }
+  ],
+  "planetCategories": [
+    {
+      "id": "lan",
+      "title": "LAN Switches",
+      "description": "Enterprise access, aggregation and core networking."
+    },
+    {
+      "id": "industrial",
+      "title": "Industrial Ethernet",
+      "description": "Rugged networking for demanding operating environments."
+    },
+    {
+      "id": "poe",
+      "title": "Power over Ethernet",
+      "description": "Power and data distribution over network cabling."
+    },
+    {
+      "id": "automation",
+      "title": "Industrial Automation",
+      "description": "Industrial communications, sensing and energy monitoring."
+    },
+    {
+      "id": "management",
+      "title": "Network Management",
+      "description": "Centralized visibility and network administration."
+    },
+    {
+      "id": "security",
+      "title": "Network Security",
+      "description": "Secure connectivity for enterprise and industrial networks."
+    },
+    {
+      "id": "media",
+      "title": "Media Conversion",
+      "description": "Copper-to-fibre and optical network connectivity."
+    },
+    {
+      "id": "broadband",
+      "title": "Broadband Communication",
+      "description": "Access networks and last-mile connectivity."
+    },
+    {
+      "id": "wireless",
+      "title": "Wireless LAN",
+      "description": "Wireless access for enterprise and industrial environments."
+    },
+    {
+      "id": "surveillance",
+      "title": "IP Surveillance",
+      "description": "Network video and intelligent surveillance."
+    },
+    {
+      "id": "telephony",
+      "title": "IP Telephony",
+      "description": "IP-based voice communications."
+    },
+    {
+      "id": "peripheral",
+      "title": "Network Peripheral",
+      "description": "Accessories for network deployment."
+    },
+    {
+      "id": "home",
+      "title": "Home Automation",
+      "description": "Connected devices for smart environments."
+    }
+  ],
+  "planetProductFamilies": [
+    {
+      "category": "lan",
+      "title": "Layer 3 Managed Switches",
+      "description": "Routing and switching for enterprise core and aggregation networks."
+    },
+    {
+      "category": "lan",
+      "title": "Layer 2+ Managed Switches",
+      "description": "Managed connectivity for access and distribution networks."
+    },
+    {
+      "category": "lan",
+      "title": "Web Smart Switches",
+      "description": "Web-configurable switches for smaller networks."
+    },
+    {
+      "category": "lan",
+      "title": "Unmanaged Switches",
+      "description": "Plug-and-play Ethernet connectivity."
+    },
+    {
+      "category": "lan",
+      "title": "Data Centre Switches",
+      "description": "High-bandwidth switching for data centre infrastructure."
+    },
+    {
+      "category": "lan",
+      "title": "Metro Ethernet Switches",
+      "description": "Fibre aggregation for metropolitan networks."
+    },
+    {
+      "category": "industrial",
+      "title": "Rack-mount Industrial Switches",
+      "description": "Industrial switching for cabinet and rack deployments."
+    },
+    {
+      "category": "industrial",
+      "title": "DIN-rail Managed Switches",
+      "description": "Industrial managed connectivity for control cabinets."
+    },
+    {
+      "category": "industrial",
+      "title": "DIN-rail Unmanaged Switches",
+      "description": "Simple industrial Ethernet connectivity."
+    },
+    {
+      "category": "industrial",
+      "title": "Flat-type Industrial Switches",
+      "description": "Compact wall-mount networking equipment."
+    },
+    {
+      "category": "industrial",
+      "title": "EN50155 Railway Switches",
+      "description": "Switches for rail and transport applications."
+    },
+    {
+      "category": "industrial",
+      "title": "Industrial Media Converters",
+      "description": "Fibre and copper connectivity in industrial environments."
+    },
+    {
+      "category": "industrial",
+      "title": "Industrial Cellular Gateways",
+      "description": "Cellular connectivity for remote industrial networks."
+    },
+    {
+      "category": "poe",
+      "title": "PoE+ Managed Switches",
+      "description": "Managed Ethernet switching with IEEE 802.3at power delivery."
+    },
+    {
+      "category": "poe",
+      "title": "PoE++ Managed Switches",
+      "description": "High-power Ethernet switching for compatible devices."
+    },
+    {
+      "category": "poe",
+      "title": "PoE Injectors and Hubs",
+      "description": "Add power delivery to existing Ethernet links."
+    },
+    {
+      "category": "poe",
+      "title": "PoE Splitters",
+      "description": "Separate Ethernet data and DC power for compatible equipment."
+    },
+    {
+      "category": "poe",
+      "title": "PoE Extenders",
+      "description": "Extend PoE connectivity beyond typical deployment distances."
+    },
+    {
+      "category": "poe",
+      "title": "Long Reach PoE",
+      "description": "Network and power connectivity over extended cable runs."
+    },
+    {
+      "category": "poe",
+      "title": "Industrial PoE Equipment",
+      "description": "Rugged power and data distribution."
+    },
+    {
+      "category": "automation",
+      "title": "LoRaWAN Gateways",
+      "description": "Long-range wireless connectivity for IoT devices."
+    },
+    {
+      "category": "automation",
+      "title": "LoRaWAN Sensors and Controllers",
+      "description": "Remote sensing and control in compatible IoT networks."
+    },
+    {
+      "category": "automation",
+      "title": "Modbus Gateways",
+      "description": "Bridge industrial devices and Modbus networks."
+    },
+    {
+      "category": "automation",
+      "title": "Serial Device Servers",
+      "description": "Connect serial equipment to Ethernet networks."
+    },
+    {
+      "category": "automation",
+      "title": "EtherCAT Devices",
+      "description": "Industrial networking for compatible automation systems."
+    },
+    {
+      "category": "automation",
+      "title": "Smart Power Meters",
+      "description": "Monitor electrical energy use and operating parameters."
+    },
+    {
+      "category": "automation",
+      "title": "Industrial I/O Modules",
+      "description": "Connect field signals and automation systems."
+    },
+    {
+      "category": "management",
+      "title": "Universal Network Management Systems",
+      "description": "Centralized monitoring and management of compatible devices."
+    },
+    {
+      "category": "management",
+      "title": "Network Management Controllers",
+      "description": "Dedicated controllers for network operations."
+    },
+    {
+      "category": "management",
+      "title": "Cloud Network Management",
+      "description": "Remote monitoring through supported cloud platforms."
+    },
+    {
+      "category": "management",
+      "title": "Renewable Energy Management",
+      "description": "Monitoring and management of compatible renewable-energy network equipment."
+    },
+    {
+      "category": "security",
+      "title": "VPN Security Routers",
+      "description": "Secure connectivity between sites and remote networks."
+    },
+    {
+      "category": "security",
+      "title": "Cybersecurity Gateways",
+      "description": "Network traffic security and threat protection."
+    },
+    {
+      "category": "security",
+      "title": "Zero Trust Security Gateways",
+      "description": "Access control for supported zero-trust deployments."
+    },
+    {
+      "category": "security",
+      "title": "Industrial Security Routers",
+      "description": "Secure routing for industrial networks."
+    },
+    {
+      "category": "media",
+      "title": "Gigabit Media Converters",
+      "description": "Convert between compatible copper and fibre interfaces."
+    },
+    {
+      "category": "media",
+      "title": "10G Media Converters",
+      "description": "High-speed media conversion for fibre networks."
+    },
+    {
+      "category": "media",
+      "title": "SFP and SFP+ Transceivers",
+      "description": "Optical modules for compatible network interfaces."
+    },
+    {
+      "category": "media",
+      "title": "Media Converter Chassis",
+      "description": "Centralized mounting for compatible conversion modules."
+    },
+    {
+      "category": "broadband",
+      "title": "GPON and XGS-PON OLTs",
+      "description": "Optical line terminals for passive optical networks."
+    },
+    {
+      "category": "broadband",
+      "title": "Optical Network Units",
+      "description": "Subscriber-side optical network connectivity."
+    },
+    {
+      "category": "broadband",
+      "title": "Ethernet over VDSL",
+      "description": "Broadband connectivity over compatible copper infrastructure."
+    },
+    {
+      "category": "wireless",
+      "title": "Indoor Wireless Access Points",
+      "description": "Wi-Fi connectivity for commercial and enterprise spaces."
+    },
+    {
+      "category": "wireless",
+      "title": "Outdoor Wireless Access Points",
+      "description": "Wireless connectivity for outdoor deployments."
+    },
+    {
+      "category": "wireless",
+      "title": "Industrial Wireless Access Points",
+      "description": "Rugged wireless connectivity for industrial environments."
+    },
+    {
+      "category": "wireless",
+      "title": "Wireless Controllers",
+      "description": "Centralized management of compatible wireless access points."
+    },
+    {
+      "category": "surveillance",
+      "title": "IP Cameras",
+      "description": "Network-based video capture."
+    },
+    {
+      "category": "surveillance",
+      "title": "Network Video Recorders",
+      "description": "Recording and management of compatible IP cameras."
+    },
+    {
+      "category": "surveillance",
+      "title": "AI Surveillance Stations",
+      "description": "Intelligent video analytics for compatible surveillance systems."
+    },
+    {
+      "category": "telephony",
+      "title": "IP Phones",
+      "description": "Network-based voice communication endpoints."
+    },
+    {
+      "category": "telephony",
+      "title": "IP PBX Systems",
+      "description": "IP telephony call management."
+    },
+    {
+      "category": "telephony",
+      "title": "VoIP Gateways",
+      "description": "Connect compatible telephone and IP voice networks."
+    },
+    {
+      "category": "peripheral",
+      "title": "Network Adapters",
+      "description": "Connectivity accessories for compatible systems."
+    },
+    {
+      "category": "peripheral",
+      "title": "Power Supplies and Accessories",
+      "description": "Supporting equipment for network installations."
+    },
+    {
+      "category": "home",
+      "title": "Smart Home Gateways",
+      "description": "Centralized connectivity for compatible smart home devices."
+    },
+    {
+      "category": "home",
+      "title": "Smart Sensors",
+      "description": "Monitoring for compatible home automation systems."
+    }
+  ],
+  "industryGroups": [
+    {
+      "title": "Industrial & Energy",
+      "prominent": true,
+      "industries": [
+        "Oil & gas",
+        "Water & power",
+        "Manufacturing",
+        "Transportation & logistics",
+        "Defence"
+      ]
+    },
+    {
+      "title": "Enterprise & Financial",
+      "industries": [
+        "Banking & financial services",
+        "Insurance",
+        "Telecommunications",
+        "Payment gateways"
+      ]
+    },
+    {
+      "title": "Institutional & Public",
+      "industries": [
+        "Government",
+        "Healthcare",
+        "Education & e-learning"
+      ]
+    },
+    {
+      "title": "Commercial & Digital",
+      "industries": [
+        "Hospitality",
+        "Retail",
+        "E-commerce & m-commerce",
+        "Media & entertainment"
+      ]
+    }
+  ],
+  "industrialPastOrganizations": [
+    {
+      "name": "Honeywell Automation",
+      "logo": "honeywell-automation.png",
+      "website": "https://automation.honeywell.com/"
+    },
+    {
+      "name": "Rockwell Automation",
+      "website": "https://www.rockwellautomation.com/"
+    },
+    {
+      "name": "SKF India",
+      "logo": "skf-india.png",
+      "website": "https://www.skf.com/in"
+    },
+    {
+      "name": "OQ",
+      "logo": "oq.png",
+      "website": "https://oq.com/en"
+    },
+    {
+      "name": "PDO",
+      "website": "https://www.pdo.co.om/en/Pages/Home.aspx"
+    },
+    {
+      "name": "Shell Technology",
+      "logo": "shell-technology.png",
+      "website": "https://www.shell.com/"
+    },
+    {
+      "name": "OPTUM CPC",
+      "logo": "optum-cpc.png",
+      "website": "https://www.optum.in/"
+    },
+    {
+      "name": "Sensia Energy"
+    },
+    {
+      "name": "ARG Technology"
+    }
+  ],
+  "enterprisePastOrganizations": [
+    {
+      "name": "Datamatics",
+      "logo": "datamatics.png",
+      "website": "https://www.datamatics.com/"
+    },
+    {
+      "name": "Snapdeal",
+      "logo": "snapdeal.png",
+      "website": "https://www.snapdeal.com/"
+    },
+    {
+      "name": "AJIO",
+      "logo": "ajio.png",
+      "website": "https://www.ajio.com/"
+    },
+    {
+      "name": "Network International",
+      "logo": "network-international.png",
+      "website": "https://www.network.ae/en"
+    },
+    {
+      "name": "Paytm",
+      "logo": "paytm.png",
+      "website": "https://paytm.com/"
+    },
+    {
+      "name": "InnovationM Technology Solutions"
+    },
+    {
+      "name": "IDFC FIRST Bank",
+      "logo": "idfc-first-bank.png",
+      "website": "https://www.idfcfirstbank.com/"
+    },
+    {
+      "name": "Roundglass",
+      "logo": "roundglass.png",
+      "website": "https://www.round.glass/"
+    },
+    {
+      "name": "FoodKonnekt"
+    },
+    {
+      "name": "PharmEasy",
+      "logo": "pharmeasy.png",
+      "website": "https://pharmeasy.in/"
+    },
+    {
+      "name": "Intelliswift",
+      "logo": "intelliswift.png",
+      "website": "https://www.intelliswift.com/"
+    },
+    {
+      "name": "EzMall"
+    },
+    {
+      "name": "ATRIBS"
+    }
+  ],
+  "solutionDivisions": [
+    {
+      "id": "technology-infrastructure",
+      "title": "Technology & Infrastructure",
+      "description": "Enterprise networks, communications, IT operations and security.",
+      "solutions": [
+        "ict",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "industrial-technologies",
+      "title": "Industrial Technologies",
+      "description": "Process control, automation systems, upgrades and plant integration.",
+      "solutions": [
+        "industrial-automation"
+      ]
+    },
+    {
+      "id": "engineering-instrumentation",
+      "title": "Engineering & Instrumentation",
+      "description": "Engineering design, instrumentation, commissioning and field support.",
+      "solutions": [
+        "engineering",
+        "instrumentation"
+      ]
+    },
+    {
+      "id": "building-digital",
+      "title": "Building & Digital Solutions",
+      "description": "Building controls, connected physical systems and software delivery.",
+      "solutions": [
+        "building-automation",
+        "elv",
+        "software"
+      ]
+    }
+  ]
+}

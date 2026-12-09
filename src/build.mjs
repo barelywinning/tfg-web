@@ -113,7 +113,7 @@ function renderHome() {
     </div></div>
     <section class="section norden-home-feature"><div class="container norden-feature-grid">
       <div class="norden-feature-copy">
-        <span class="eyebrow section-kicker">Featured distribution portfolio · Oman</span>
+        <span class="eyebrow section-kicker">Authorized distribution portfolio · Oman</span>
         <h2>Think PLANET Technology.<br>Think TechFusionGulf.</h2>
         <p class="body-copy">Explore PLANET's portfolio of enterprise networking, industrial Ethernet, Power over Ethernet and intelligent automation products available through TechFusionGulf in Oman.</p>
         <a class="text-link" href="planet.html">Explore the PLANET catalogue →</a>
@@ -141,7 +141,7 @@ function renderHome() {
         <a href="norden.html#catalogue"><span>04</span><strong>Power &amp; infrastructure</strong><b>↗</b></a>
       </div>
       <div class="norden-feature-copy">
-        <span class="eyebrow section-kicker">Featured distribution portfolio · Oman</span>
+        <span class="eyebrow section-kicker">Authorized distribution portfolio · Oman</span>
         <h2>Norden products.<br>Through TechFusionGulf.</h2>
         <p class="body-copy">Explore Norden's portfolio of surveillance, connectivity, professional AV, power and building technology products available through TechFusionGulf in Oman.</p>
         <a class="text-link" href="norden.html">Explore the Norden catalogue →</a>
@@ -327,12 +327,12 @@ function renderNorden() {
         <a class="text-link" href="${basePath()}contact.html?topic=Norden&amp;product=${encodeURIComponent(product.title)}">Enquire about this product →</a>
       </article>`;
   }).join("");
-  return `${hero("Norden · Distribution in Oman", "Norden technology, through TechFusionGulf.", "Explore Norden's portfolio of products across surveillance, cabling, professional AV, power, access control, fire safety and data-centre infrastructure.", `<strong>Product enquiries</strong>Contact TechFusionGulf for product information, model-specific specifications, datasheets and quotation requests in Oman.`)}
+  return `${hero("Norden · Authorized distributor in Oman", "Norden technology, through TechFusionGulf.", "Explore Norden's portfolio of products across surveillance, cabling, professional AV, power, access control, fire safety and data-centre infrastructure.", `<strong>Product enquiries</strong>Contact TechFusionGulf for product information, model-specific specifications, datasheets and quotation requests in Oman.`)}
     <section class="section section-compact"><div class="container">
       <div class="norden-intro-panel">
         <span class="eyebrow section-kicker">Norden at TechFusionGulf</span>
         <h2>Technology for connected, secure and operational environments.</h2>
-        <p class="body-copy">TechFusionGulf makes Norden's product portfolio accessible to customers in Oman. Browse the product families below and contact our team for model selection, current documentation, availability and quotations.</p>
+        <p class="body-copy">TechFusionGulf is an authorized distributor of Norden products in Oman. Browse the product families below and contact our team for model selection, current documentation, availability and quotations.</p>
         <a class="button" href="${basePath()}contact.html?topic=Norden">Enquire about Norden <span aria-hidden="true">↗</span></a>
       </div>
     </div></section>
@@ -412,12 +412,12 @@ function renderPlanet() {
         <a class="text-link" href="${basePath()}contact.html?topic=PLANET&amp;product=${encodeURIComponent(product.title)}">Enquire about this product →</a>
       </article>`;
   }).join("");
-  return `${hero("PLANET · Networking &amp; communication", "Think PLANET Technology. Think TechFusionGulf.", "Explore PLANET Technology's portfolio of enterprise networking, industrial Ethernet, Power over Ethernet, network security and industrial automation.", `<strong>Product enquiries</strong>Contact TechFusionGulf for product information, model-specific specifications, datasheets and quotation requests in Oman.`)}
+  return `${hero("PLANET · Authorized distributor in Oman", "Think PLANET Technology. Think TechFusionGulf.", "Explore PLANET Technology's portfolio of enterprise networking, industrial Ethernet, Power over Ethernet, network security and industrial automation.", `<strong>Product enquiries</strong>Contact TechFusionGulf for product information, model-specific specifications, datasheets and quotation requests in Oman.`)}
     <section class="section section-compact"><div class="container">
       <div class="norden-intro-panel">
         <span class="eyebrow section-kicker">PLANET at TechFusionGulf</span>
         <h2>Intelligent connectivity for enterprise and industrial environments.</h2>
-        <p class="body-copy">Explore PLANET Technology's networking and communication portfolio through TechFusionGulf in Oman. Browse the product families below and contact our team for model selection, current documentation, availability and quotations.</p>
+        <p class="body-copy">TechFusionGulf is an authorized distributor of PLANET Technology products in Oman. Browse the product families below and contact our team for model selection, current documentation, availability and quotations.</p>
         <a class="button" href="${basePath()}contact.html?topic=PLANET">Enquire about PLANET <span aria-hidden="true">↗</span></a>
       </div>
     </div></section>
